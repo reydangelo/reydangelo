@@ -1,36 +1,18 @@
 <p align="center"><img src="header.svg" alt="Rey: running on O(caffeine)" width="100%"></p>
-
-<p align="center">running on O(caffeine)<br><a href="https://github.com/reydangelo">GitHub</a></p>
-
-<p align="center">✦ ───────────────────────────── ✦</p>
-
-## Who I am
-
-**Focus:** `Python` · `JavaScript` · `React Native`
-
-I like building Discord bots, browser extensions and small apps.
-
-<p align="center">✦ ───────────────────────────── ✦</p>
-
-## Toolbox
-
-Python · JavaScript · React Native
-
-<p align="center">✦ ───────────────────────────── ✦</p>
-
-## Projects
-
-| | |
-|---|---|
-| **[Astro](https://github.com/reydangelo/Astro)**<br>Discord bot that streams YouTube audio<br><sub>Python</sub> | **[Discloud](https://github.com/reydangelo/Discloud)**<br>Chrome extension for real-time SoundCloud streams<br><sub>JavaScript</sub> |
-| **[Perky](https://github.com/reydangelo/Perky)**<br>Discord bot that provides perks for server members<br><sub>Python</sub> | **[Statles.ID](https://github.com/reydangelo/Statles.ID)**<br>Digital ID and marketplace for refugees<br><sub>JavaScript</sub> |
-
-<p align="center">✦ ───────────────────────────── ✦</p>
-
-## Activity
-
-![Contribution summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=reydangelo&theme=github_dark)
-
-<p align="center">✦ ───────────────────────────── ✦</p>
-
-<p align="center"><b>Let's build something.</b></p>
+<p align="center"><img src="cards/about.svg" alt="Who I am" width="100%"></p>
+<p align="center"><img src="cards/toolbox.svg" alt="Toolbox" width="100%"></p>
+<p align="center"><img src="cards/projects.svg" alt="Projects" width="100%"></p>
+<p align="center">
+<a href="https://github.com/reydangelo/Triv"><img src="cards/project-1.svg" alt="Triv" width="49%"></a>
+<a href="https://github.com/reydangelo/Astro"><img src="cards/project-2.svg" alt="Astro" width="49%"></a>
+</p>
+<p align="center">
+<a href="https://github.com/reydangelo/Discloud"><img src="cards/project-3.svg" alt="Discloud" width="49%"></a>
+<a href="https://github.com/reydangelo/Perky"><img src="cards/project-4.svg" alt="Perky" width="49%"></a>
+</p>
+<p align="center">
+<a href="https://github.com/reydangelo/Statles.ID"><img src="cards/project-5.svg" alt="Statles.ID" width="49%"></a>
+<a href="https://github.com/reydangelo/nostr-chat-app"><img src="cards/project-6.svg" alt="nostr-chat-app" width="49%"></a>
+</p>
+<p align="center"><img src="cards/activity.svg" alt="Contribution activity" width="100%"></p>
+<p align="center"><img src="cards/footer.svg" alt="Let us build something" width="100%"></p>

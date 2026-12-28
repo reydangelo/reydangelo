@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Who I am">
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.f { opacity: 0; animation: in .8s ease forwards; }
+.p { animation: pulse 2.4s ease-in-out infinite; }
+.sweep { animation: sweep 7s linear infinite; }
+@keyframes in { to { opacity: 1; } }
+@keyframes pulse { 50% { opacity: .25; } }
+@keyframes sweep { from { transform: translateX(-260px); } to { transform: translateX(1200px); } }
+
+</style>
+<defs>
+<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7aa2ff" stroke-opacity=".07"/></pattern>
+<linearGradient id="b"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="280" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="280" fill="#080c1a"/><rect width="1200" height="280" fill="url(#g)"/>
+<rect class="sweep" width="260" height="2" fill="url(#b)"/>
+<text x="48" y="52" font-size="13" fill="#58a6ff" letter-spacing="4">WHO I AM</text><text x="48" y="94" font-size="32" fill="#f0f6ff" font-weight="700">Identity, with signal</text><g class="f" style="animation-delay:0.30s"><text x="48" y="142" font-size="19" fill="#9fb0d8" >I like building Discord bots, browser</text></g><g class="f" style="animation-delay:0.50s"><text x="48" y="172" font-size="19" fill="#9fb0d8" >extensions and small apps.</text></g><g class="f" style="animation-delay:0.80s"><text x="48" y="232" font-size="16" fill="#dbe4ff" >Focus: Python / JavaScript / React Native</text></g><rect x="760" y="40" width="392" height="200" rx="16" fill="#0d142b" stroke="#7aa2ff" stroke-opacity=".25"/><circle class="p" cx="792" cy="76" r="5" fill="#3fb950"/><text x="808" y="81" font-size="13" fill="#8b9cc7" letter-spacing="3">LIVE SIGNAL</text><g class="f" style="animation-delay:1.00s"><text x="790" y="128" font-size="17" fill="#dbe4ff" >&gt; running on O(caffeine)</text></g><g class="f" style="animation-delay:1.40s"><text x="790" y="166" font-size="17" fill="#dbe4ff" >&gt; shipping side projects</text></g><g class="f" style="animation-delay:1.80s"><text x="790" y="204" font-size="17" fill="#dbe4ff" >&gt; on GitHub since 2021</text></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="279" rx="22" fill="none" stroke="#7aa2ff" stroke-opacity=".22"/>
+</svg>
