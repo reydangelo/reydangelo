@@ -31,16 +31,16 @@ text {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 {extra}
 </style>
 <defs>
-<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7aa2ff" stroke-opacity=".07"/></pattern>
-<linearGradient id="b"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
+<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#3d63c4" stroke-opacity=".07"/></pattern>
+<linearGradient id="b"><stop offset="0" stop-color="#2f6bd8" stop-opacity="0"/><stop offset=".5" stop-color="#2f6bd8"/><stop offset="1" stop-color="#2f6bd8" stop-opacity="0"/></linearGradient>
 <clipPath id="c"><rect width="{w}" height="{h}" rx="22"/></clipPath>
 </defs>
 <g clip-path="url(#c)">
-<rect width="{w}" height="{h}" fill="#080c1a"/><rect width="{w}" height="{h}" fill="url(#g)"/>
+<rect width="{w}" height="{h}" fill="#040713"/><rect width="{w}" height="{h}" fill="url(#g)"/>
 <rect class="sweep" width="260" height="2" fill="url(#b)"/>
 {body}
 </g>
-<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="22" fill="none" stroke="#7aa2ff" stroke-opacity=".22"/>
+<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="22" fill="none" stroke="#3d63c4" stroke-opacity=".22"/>
 </svg>
 '''
     (OUT / "cards" / f"{name}.svg").write_text(svg, encoding="utf-8")
@@ -51,7 +51,7 @@ def t(x, y, s, size=18, fill="#dbe4ff", extra=""):
 
 
 def heading(kicker, title):
-    return t(48, 52, kicker, 13, "#58a6ff", 'letter-spacing="4"') + t(48, 94, title, 32, "#f0f6ff", 'font-weight="700"')
+    return t(48, 52, kicker, 13, "#2f6bd8", 'letter-spacing="4"') + t(48, 94, title, 32, "#f0f6ff", 'font-weight="700"')
 
 
 def fade(delay, inner):
@@ -66,7 +66,7 @@ best = run = 0
 for d in days:
     run = run + 1 if d["contributionCount"] else 0
     best = max(best, run)
-level = {"NONE": "#121a33", "FIRST_QUARTILE": "#17336e", "SECOND_QUARTILE": "#2453b3", "THIRD_QUARTILE": "#3b7cf0", "FOURTH_QUARTILE": "#8ec2ff"}
+level = {"NONE": "#0b1126", "FIRST_QUARTILE": "#122760", "SECOND_QUARTILE": "#1c3f91", "THIRD_QUARTILE": "#2a5cc4", "FOURTH_QUARTILE": "#3b7cf0"}
 body = heading("MOMENTUM", "The trail behind the work")
 left = (1200 - len(cal["weeks"]) * 20) / 2
 for i, wk in enumerate(cal["weeks"]):

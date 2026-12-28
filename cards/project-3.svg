@@ -10,14 +10,14 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
 </style>
 <defs>
-<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7aa2ff" stroke-opacity=".07"/></pattern>
-<linearGradient id="b"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
+<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#3d63c4" stroke-opacity=".07"/></pattern>
+<linearGradient id="b"><stop offset="0" stop-color="#2f6bd8" stop-opacity="0"/><stop offset=".5" stop-color="#2f6bd8"/><stop offset="1" stop-color="#2f6bd8" stop-opacity="0"/></linearGradient>
 <clipPath id="c"><rect width="590" height="214" rx="22"/></clipPath>
 </defs>
 <g clip-path="url(#c)">
-<rect width="590" height="214" fill="#080c1a"/><rect width="590" height="214" fill="url(#g)"/>
+<rect width="590" height="214" fill="#040713"/><rect width="590" height="214" fill="url(#g)"/>
 <rect class="sweep" width="260" height="2" fill="url(#b)"/>
-<g class="f" style="animation-delay:0.44s"><text x="32" y="56" font-size="30" fill="#58a6ff" font-weight="700">Discloud</text><text x="32" y="100" font-size="20" fill="#9fb0d8" >Chrome extension for real-time</text><text x="32" y="128" font-size="20" fill="#9fb0d8" >SoundCloud streams.</text><circle class="p" cx="39" cy="177" r="7" fill="#f1e05a"/><text x="56" y="184" font-size="18" fill="#dbe4ff" >JavaScript</text><text x="556" y="184" font-size="26" fill="#8b9cc7" text-anchor="end">↗</text></g>
+<g class="f" style="animation-delay:0.44s"><text x="32" y="56" font-size="30" fill="#2f6bd8" font-weight="700">Discloud</text><text x="32" y="100" font-size="20" fill="#9fb0d8" >Chrome extension for real-time</text><text x="32" y="128" font-size="20" fill="#9fb0d8" >SoundCloud streams.</text><circle class="p" cx="39" cy="177" r="7" fill="#f1e05a"/><text x="56" y="184" font-size="18" fill="#dbe4ff" >JavaScript</text><text x="556" y="184" font-size="26" fill="#8b9cc7" text-anchor="end">↗</text></g>
 </g>
-<rect x=".5" y=".5" width="589" height="213" rx="22" fill="none" stroke="#7aa2ff" stroke-opacity=".22"/>
+<rect x=".5" y=".5" width="589" height="213" rx="22" fill="none" stroke="#3d63c4" stroke-opacity=".22"/>
 </svg>
