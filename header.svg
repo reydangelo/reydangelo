@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-label="Rey: Python, JavaScript and React Native. Running on O(caffeine).">
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
+text.a { font-size: 7.2px; fill: #a9c1ff; opacity: 0; animation: in .5s ease forwards; }
+tspan.a { opacity: 0; animation: in .1s linear forwards; }
+.k1 { animation-delay: .6s !important; } .k2 { animation-delay: .9s !important; } .k3 { animation-delay: 1.2s !important; }
+.fade { opacity: 0; animation: in .8s ease forwards; }
+.t { opacity: 0; animation: tick 15.0s linear infinite both; }
+.spin { transform-origin: 898px 245px; animation: spin 24s linear infinite; }
+.back { animation-duration: 40s; animation-direction: reverse; }
+.scan { animation: scan 5s ease-in-out infinite alternate; }
+.cur { animation: blink 1s steps(1) infinite; }
+@keyframes in { to { opacity: 1; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes scan { from { transform: translateY(0); } to { transform: translateY(390px); } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes tick { 0% { opacity: 0; } 3%, 14% { opacity: 1; } 16.6%, 100% { opacity: 0; } }
+</style>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7aa2ff" stroke-opacity=".07"/></pattern>
+<radialGradient id="glow"><stop offset="0" stop-color="#3b6cff" stop-opacity=".30"/><stop offset="1" stop-color="#3b6cff" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="610" rx="22" fill="#080c1a"/>
+<rect width="1200" height="610" rx="22" fill="url(#grid)"/>
+<circle cx="898" cy="245" r="300" fill="url(#glow)"/>
+<circle class="spin" cx="898" cy="245" r="212" fill="none" stroke="#7aa2ff" stroke-opacity=".55" stroke-dasharray="90 60 20 140"/>
+<circle class="spin back" cx="898" cy="245" r="226" fill="none" stroke="#7aa2ff" stroke-opacity=".25" stroke-dasharray="4 14"/>
+<text class="a" style="animation-delay:0.30s" x="700" y="52.0" textLength="396" lengthAdjust="spacingAndGlyphs">                                              :                                             </text>
+<text class="a" style="animation-delay:0.33s" x="700" y="59.3" textLength="396" lengthAdjust="spacingAndGlyphs">                                  ::::..   .:-=+##%##*+-:.                                  </text>
+<text class="a" style="animation-delay:0.37s" x="700" y="66.6" textLength="396" lengthAdjust="spacingAndGlyphs">                             ..:--=-:. .-+*+=-:..:+*%@@@@%%*+-.                             </text>
+<text class="a" style="animation-delay:0.41s" x="700" y="73.9" textLength="396" lengthAdjust="spacingAndGlyphs">                         *=.-+*%@%###*==#%@@@@@%+-:-+#%@%%@@@@%#+:                          </text>
+<text class="a" style="animation-delay:0.44s" x="700" y="81.2" textLength="396" lengthAdjust="spacingAndGlyphs">                      :  ==*%@@%###%@@@@@%%%%%%@@%+:.-+#%@@%%%@@@@#+:                       </text>
+<text class="a" style="animation-delay:0.47s" x="700" y="88.5" textLength="396" lengthAdjust="spacingAndGlyphs">                      ...*%@@%%@%%%#++##%@@%@@@%%@@%+  .=*#%@%%%#%@%%*=:.                   </text>
+<text class="a" style="animation-delay:0.51s" x="700" y="95.8" textLength="396" lengthAdjust="spacingAndGlyphs">                  .:=*%%%@@%@@@%%@@@%+=**#%@@%@@@@%%@#=  .+*#%@%#+##*+++++=                 </text>
+<text class="a" style="animation-delay:0.55s" x="700" y="103.1" textLength="396" lengthAdjust="spacingAndGlyphs">                -**+*%@@%%%@@@%%%#@%%@*+%#**%@@%@@@%%*+=.  +#+#@@%++%%*-.  ..               </text>
+<text class="a" style="animation-delay:0.58s" x="700" y="110.4" textLength="396" lengthAdjust="spacingAndGlyphs">              -*+:-#%@%@%%@@@@@%%++@%%@**@@*=#%@%%@%@#:.-.  =%++%@@*-#@%#*-                 </text>
+<text class="a" style="animation-delay:0.61s" x="700" y="117.7" textLength="396" lengthAdjust="spacingAndGlyphs">            :*=. +@@%%%@#%@@@@@@%%:-@%%@**@%=**#%%%%%#:  ....=@#+#%@*.*@#++*=  :=           </text>
+<text class="a" style="animation-delay:0.65s" x="700" y="125.0" textLength="396" lengthAdjust="spacingAndGlyphs">           ==.  +@%%@@%@*%%@@@@%%=. -@%%%*%@+.:=*%@%%@%- :. --=@%**%@- +@#-.=*- .-          </text>
+<text class="a" style="animation-delay:0.69s" x="700" y="132.3" textLength="396" lengthAdjust="spacingAndGlyphs">          =:   +%%%@%%%@*%@%%@@%@#   +@%@%%%*:  .=#%%%@@*+*. #=+@@++%%: =@%= .++.           </text>
+<text class="a" style="animation-delay:0.72s" x="700" y="139.6" textLength="396" lengthAdjust="spacingAndGlyphs">         -    =%%%@%%@%%*##@@%%%%@=.--#@%%@@%-    :*%%%%@@@%..@-*@%-=+%+:=%%=. :+:          </text>
+<text class="a" style="animation-delay:0.76s" x="700" y="146.9" textLength="396" lengthAdjust="spacingAndGlyphs">        -    :#@%%@**#%#**-+%@%%%%%=%#+%#*@%%-   ..:+%%%@@%@%.*%-#@+:--%@*#@#-.  -:         </text>
+<text class="a" style="animation-delay:0.79s" x="700" y="154.2" textLength="396" lengthAdjust="spacingAndGlyphs">        -    =%%%@#=:.*##+- .-%%%%@*#@%%%=#@%=...    =@%%%@%@#-%#=%#:--:#@%%@+-   ::        </text>
+<text class="a" style="animation-delay:0.82s" x="700" y="161.5" textLength="396" lengthAdjust="spacingAndGlyphs">        :   =@@%%@+:. -@#=-   -@%@%%%%%%%=+%%+        -%%=#@%@*%@*#@=.:-:*@%%%-:   :.       </text>
+<text class="a" style="animation-delay:0.86s" x="700" y="168.8" textLength="396" lengthAdjust="spacingAndGlyphs">         :+%%*#%%@:.  =@%--    +@%@%@@@%@-:#@+         :%#:%@%@%%%%%+: -  +@%@*:.   :       </text>
+<text class="a" style="animation-delay:0.90s" x="700" y="176.1" textLength="396" lengthAdjust="spacingAndGlyphs">      .:=+=: -%%@%    *@@-: ..-:*@%@%@%%%: +@*          :@=-*@%@@%%@=: :.  =%%%:: : :       </text>
+<text class="a" style="animation-delay:0.93s" x="700" y="183.4" textLength="396" lengthAdjust="spacingAndGlyphs">            -@%%@*  ::+@@+. :+.#:#@%@@%%%: :%=  ....     -%:.#%%@%%%-: :    %@@-: -         </text>
+<text class="a" style="animation-delay:0.97s" x="700" y="190.7" textLength="396" lengthAdjust="spacingAndGlyphs">           :@+#%@=.=%*+@**  .@=+#:%@%@@%*-:+%**=-=++=--.. +*.:@%@%@%.:::   .%%%#: :.        </text>
+<text class="a" style="animation-delay:1.00s" x="700" y="198.0" textLength="396" lengthAdjust="spacingAndGlyphs">          .%+-@%@=*@@*+@+*: .%@+##-%@%@%##*+#:  -+==+=:=:  %: +@%@%%:-=-=+-:+#@@%:          </text>
+<text class="a" style="animation-delay:1.04s" x="700" y="205.3" textLength="396" lengthAdjust="spacingAndGlyphs">          *+:+@%%%%%%*+@*%+: #%%#@#+%@%%**. +: :#+*#**= .  =: .%%%*#*+==- -***%#*%+       . </text>
+<text class="a" style="animation-delay:1.07s" x="700" y="212.6" textLength="396" lengthAdjust="spacingAndGlyphs">         .#::*@%%@%%@**%*@%=--@%@%@%+%@*.:. == :*+**+*+    :.  =@@=+*=*+*- .%*%%+.+*-   :---</text>
+<text class="a" style="animation-delay:1.10s" x="700" y="219.9" textLength="396" lengthAdjust="spacingAndGlyphs">         +-::%@%@%@%@#+%#@@+*-#@%@%@%#% :.  -=  :+*=+*=    +.   %*.++-#++#  ##%%@=  :::.. .=</text>
+<text class="a" style="animation-delay:1.14s" x="700" y="227.2" textLength="396" lengthAdjust="spacingAndGlyphs">         + :+@%@@@@%@%+%*@%*+#=%%@@%@@%=-   :-     ..     :=   -%. --:==*+  #@%%+%:        .</text>
+<text class="a" style="animation-delay:1.18s" x="700" y="234.5" textLength="396" lengthAdjust="spacingAndGlyphs">         - -*#%%@@@@%@*##%%*+##*@%@@@%@@#:  ::            .   :#: .:    ..  +%%@#-#         </text>
+<text class="a" style="animation-delay:1.21s" x="700" y="241.8" textLength="396" lengthAdjust="spacingAndGlyphs">         - :-*@%@@@@%@%*#@@%@*%%%@@@@%@%-=+::                 .         ..  :@%%%.+:        </text>
+<text class="a" style="animation-delay:1.25s" x="700" y="249.1" textLength="396" lengthAdjust="spacingAndGlyphs">         : .==@%@@@@@@%##-:-+#*%%%%%@@%@* .--.                          -.   *@@+..-        </text>
+<text class="a" style="animation-delay:1.28s" x="700" y="256.4" textLength="396" lengthAdjust="spacingAndGlyphs">           .-#@%@@@@@%%@- .  .-#%%%%%@%@%-   ..                         .    :@%+:.:        </text>
+<text class="a" style="animation-delay:1.32s" x="700" y="263.7" textLength="396" lengthAdjust="spacingAndGlyphs">            +@%@@@@@@%%%:.  ...-%@%@@%%*#%.                                  .%@% .        .</text>
+<text class="a" style="animation-delay:1.35s" x="700" y="271.0" textLength="396" lengthAdjust="spacingAndGlyphs">           :%%%@@@@@@%@#.    ...-%@%#@%#-=#=                                 .@##.      .::.</text>
+<text class="a" style="animation-delay:1.39s" x="700" y="278.3" textLength="396" lengthAdjust="spacingAndGlyphs">          .%@@@@@@@@@%@#. ...:.:. *@*=%@%:.--.                  .            :#**:    .:....</text>
+<text class="a" style="animation-delay:1.42s" x="700" y="285.6" textLength="396" lengthAdjust="spacingAndGlyphs">         -@@%+%%%@%%@@%@+.  :.  ::.-%+.+@%-     .                ......      -=#=:    :- .=-</text>
+<text class="a" style="animation-delay:1.46s" x="700" y="292.9" textLength="396" lengthAdjust="spacingAndGlyphs">      .::=-. -%%%%@@@%%%%*=  :..  ..-##..+*-.   :.:                         :: =:  :-==-. . </text>
+<text class="a" style="animation-delay:1.49s" x="700" y="300.2" textLength="396" lengthAdjust="spacingAndGlyphs">             #@@@@%%%@@%%@%#=:... .#* **: .:..   ..                     .---*::-:-=-:.   := </text>
+<text class="a" style="animation-delay:1.53s" x="700" y="307.5" textLength="396" lengthAdjust="spacingAndGlyphs">            .*.::.:+#*-%%%%@@%*=:..:.  =-.                           .::-:...:::..      -:  </text>
+<text class="a" style="animation-delay:1.56s" x="700" y="314.8" textLength="396" lengthAdjust="spacingAndGlyphs">             :    --:  #@::%%@@@@#*=:-+**=:                          ::. .::.. ..:--   - .  </text>
+<text class="a" style="animation-delay:1.60s" x="700" y="322.1" textLength="396" lengthAdjust="spacingAndGlyphs">                       :%: +@+#*#@@@@@#-.::.                              =.   :---:  =.    </text>
+<text class="a" style="animation-delay:1.63s" x="700" y="329.4" textLength="396" lengthAdjust="spacingAndGlyphs">                        .: .= :-.=%%@%@=                                 .-           :..   </text>
+<text class="a" style="animation-delay:1.67s" x="700" y="336.7" textLength="396" lengthAdjust="spacingAndGlyphs">                          .. +-..:=-+@%# :                               =                  </text>
+<text class="a" style="animation-delay:1.70s" x="700" y="344.0" textLength="396" lengthAdjust="spacingAndGlyphs">                  .---:  .-:.+-:-:..:%%@...                             -:                  </text>
+<text class="a" style="animation-delay:1.74s" x="700" y="351.3" textLength="396" lengthAdjust="spacingAndGlyphs">                  :=-=-     .=.:*-. :*@@: :               ..::---=:::---: -.                </text>
+<text class="a" style="animation-delay:1.77s" x="700" y="358.6" textLength="396" lengthAdjust="spacingAndGlyphs">                   .::    --.:*-  +..+#%:  :                    ::       :.                 </text>
+<text class="a" style="animation-delay:1.81s" x="700" y="365.9" textLength="396" lengthAdjust="spacingAndGlyphs">                          --:-: .:-..-.#.  .                    -                           </text>
+<text class="a" style="animation-delay:1.84s" x="700" y="373.2" textLength="396" lengthAdjust="spacingAndGlyphs">                            : :--:  .:.+                        =.              ::          </text>
+<text class="a" style="animation-delay:1.88s" x="700" y="380.5" textLength="396" lengthAdjust="spacingAndGlyphs">                           -=-. -      .::.                     ==:.           -=           </text>
+<text class="a" style="animation-delay:1.91s" x="700" y="387.8" textLength="396" lengthAdjust="spacingAndGlyphs">                           .-..:          ..::..                -  .:::                     </text>
+<text class="a" style="animation-delay:1.95s" x="700" y="395.1" textLength="396" lengthAdjust="spacingAndGlyphs">                          ::::=+:::.          ..::..           .-     .-:                   </text>
+<text class="a" style="animation-delay:1.98s" x="700" y="402.4" textLength="396" lengthAdjust="spacingAndGlyphs">                          ::::-+..:.               .::..       :-....  .::                  </text>
+<text class="a" style="animation-delay:2.02s" x="700" y="409.7" textLength="396" lengthAdjust="spacingAndGlyphs">                    :.  ..:.::-=:-:                   ::-.::...+.::...-:.                   </text>
+<text class="a" style="animation-delay:2.05s" x="700" y="417.0" textLength="396" lengthAdjust="spacingAndGlyphs">                      ::.. :::-= .:.                 .-.-..:.  .--==.                       </text>
+<text class="a" style="animation-delay:2.08s" x="700" y="424.3" textLength="396" lengthAdjust="spacingAndGlyphs">                          :+.:+---::-:.              -  :-:..:.   .:                        </text>
+<text class="a" style="animation-delay:2.12s" x="700" y="431.6" textLength="396" lengthAdjust="spacingAndGlyphs">                             :   .:   :::.          .: ::::-::::                            </text>
+<text class="a" style="animation-delay:2.16s" x="700" y="438.9" textLength="396" lengthAdjust="spacingAndGlyphs">                                        .:-.        -. =..=                                 </text>
+<rect class="scan" x="690" y="52" width="416" height="2" fill="url(#beam)"/>
+<text x="64" y="56" font-size="13" letter-spacing="4" fill="#8b9cc7">REY / LIVING IDENTITY</text>
+<text x="64" y="128" font-size="15" letter-spacing="4" fill="#58a6ff">HELLO, WORLD. I'M</text>
+<text x="60" y="210" font-size="96" font-weight="700" fill="#1f3a8a" transform="translate(5 5)"><tspan class="a k1">R</tspan><tspan class="a k2">e</tspan><tspan class="a k3">y</tspan></text>
+<text x="60" y="210" font-size="96" font-weight="700" fill="#f0f6ff" ><tspan class="a k1">R</tspan><tspan class="a k2">e</tspan><tspan class="a k3">y</tspan></text>
+<rect class="cur" x="236" y="140" width="12" height="72" fill="#58a6ff"/>
+<text class="fade" style="animation-delay:1.7s" x="64" y="264" font-size="20" fill="#9fb0d8">running on O(caffeine)</text>
+<g class="fade" style="animation-delay:2.2s"><rect x="64" y="304" width="92" height="34" rx="17" fill="#3776ab" fill-opacity=".10" stroke="#3776ab" stroke-opacity=".45"/><circle cx="82" cy="321" r="4" fill="#3776ab"/><text x="93" y="326" font-size="14" fill="#dbe4ff">Python</text></g><g class="fade" style="animation-delay:2.4s"><rect x="168" y="304" width="128" height="34" rx="17" fill="#f1e05a" fill-opacity=".10" stroke="#f1e05a" stroke-opacity=".45"/><circle cx="186" cy="321" r="4" fill="#f1e05a"/><text x="197" y="326" font-size="14" fill="#dbe4ff">JavaScript</text></g><g class="fade" style="animation-delay:2.6s"><rect x="308" y="304" width="146" height="34" rx="17" fill="#61dafb" fill-opacity=".10" stroke="#61dafb" stroke-opacity=".45"/><circle cx="326" cy="321" r="4" fill="#61dafb"/><text x="337" y="326" font-size="14" fill="#dbe4ff">React Native</text></g>
+<line x1="64" y1="490" x2="1136" y2="490" stroke="#7aa2ff" stroke-opacity=".25"/>
+<g class="fade" style="animation-delay:1.8s"><text x="64" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">REPOSITORIES</text><circle class="cur" cx="284" cy="524" r="3" fill="#58a6ff"/><text x="64" y="570" font-size="30" fill="#f0f6ff">6</text></g>
+<g class="fade" style="animation-delay:2.0s"><text x="344" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">STARS</text><circle class="cur" cx="564" cy="524" r="3" fill="#58a6ff"/><text x="344" y="570" font-size="30" fill="#f0f6ff">2</text></g>
+<g class="fade" style="animation-delay:2.2s"><text x="624" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">CONTRIBUTIONS</text><circle class="cur" cx="844" cy="524" r="3" fill="#58a6ff"/><text x="624" y="570" font-size="30" fill="#f0f6ff">1,126</text></g>
+<g class="fade" style="animation-delay:2.4s"><text x="904" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">FOLLOWERS</text><circle class="cur" cx="1124" cy="524" r="3" fill="#58a6ff"/><text x="904" y="570" font-size="30" fill="#f0f6ff">7</text></g>
+</svg>
