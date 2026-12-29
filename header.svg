@@ -91,6 +91,6 @@ tspan.a { opacity: 0; animation: in .1s linear forwards; }
 <line x1="64" y1="490" x2="1136" y2="490" stroke="#3d63c4" stroke-opacity=".25"/>
 <g class="fade" style="animation-delay:1.8s"><text x="64" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">REPOSITORIES</text><circle class="cur" cx="284" cy="524" r="3" fill="#2f6bd8"/><text x="64" y="570" font-size="30" fill="#f0f6ff">7</text></g>
 <g class="fade" style="animation-delay:2.0s"><text x="344" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">STARS</text><circle class="cur" cx="564" cy="524" r="3" fill="#2f6bd8"/><text x="344" y="570" font-size="30" fill="#f0f6ff">2</text></g>
-<g class="fade" style="animation-delay:2.2s"><text x="624" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">CONTRIBUTIONS</text><circle class="cur" cx="844" cy="524" r="3" fill="#2f6bd8"/><text x="624" y="570" font-size="30" fill="#f0f6ff">1,123</text></g>
-<g class="fade" style="animation-delay:2.4s"><text x="904" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">FOLLOWERS</text><circle class="cur" cx="1124" cy="524" r="3" fill="#2f6bd8"/><text x="904" y="570" font-size="30" fill="#f0f6ff">7</text></g>
+<g class="fade" style="animation-delay:2.2s"><text x="624" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">CONTRIBUTIONS</text><circle class="cur" cx="844" cy="524" r="3" fill="#2f6bd8"/><text x="624" y="570" font-size="30" fill="#f0f6ff">1,138</text></g>
+<g class="fade" style="animation-delay:2.4s"><text x="904" y="528" font-size="13" letter-spacing="3" fill="#8b9cc7">FOLLOWERS</text><circle class="cur" cx="1124" cy="524" r="3" fill="#2f6bd8"/><text x="904" y="570" font-size="30" fill="#f0f6ff">8</text></g>
 </svg>
